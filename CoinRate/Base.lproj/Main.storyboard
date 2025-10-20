@@ -1,24 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="CoinRate" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="a7T-uv-Zow">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="E7q-aG-o1T">
+                                <rect key="frame" x="16" y="118" width="361" height="150"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="249" image="bitcoinsign.arrow.trianglehead.counterclockwise.rotate.90" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="uTM-fQ-jGD">
+                                        <rect key="frame" x="-0.3333333333333357" y="0.6666666666666714" width="90.666666666666657" height="148.66666666666663"/>
+                                        <color key="tintColor" red="0.30482111645089011" green="0.3620880200328096" blue="0.37231425144625846" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="249" verticalHuggingPriority="251" text="" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dox-Fd-huG">
+                                        <rect key="frame" x="90.333333333333329" y="0.0" width="180.33333333333337" height="150"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="37"/>
+                                        <color key="textColor" red="0.30482111649999999" green="0.36208802000000001" blue="0.37231425140000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="USD" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s2j-AH-Tf1">
+                                        <rect key="frame" x="270.66666666666669" y="0.0" width="90.333333333333314" height="150"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="37"/>
+                                        <color key="textColor" red="0.30482111649999999" green="0.36208802000000001" blue="0.37231425140000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="uTM-fQ-jGD" firstAttribute="width" secondItem="E7q-aG-o1T" secondAttribute="width" multiplier="0.25" id="T09-GE-0xz"/>
+                                    <constraint firstAttribute="height" constant="150" id="Tsg-4h-rBq"/>
+                                </constraints>
+                            </stackView>
+                            <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gOc-co-3qx">
+                                <rect key="frame" x="16" y="584" width="361" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="UJc-q8-gZ6"/>
+                                </constraints>
+                            </pickerView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="a7T-uv-Zow" secondAttribute="trailing" id="8ED-qy-LVL"/>
+                            <constraint firstItem="E7q-aG-o1T" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="9eW-ax-aeQ"/>
+                            <constraint firstItem="a7T-uv-Zow" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="A6b-9i-mmt"/>
+                            <constraint firstAttribute="bottom" secondItem="a7T-uv-Zow" secondAttribute="bottom" id="Ima-Jf-DMc"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="gOc-co-3qx" secondAttribute="trailing" id="M6L-tr-Vca"/>
+                            <constraint firstItem="a7T-uv-Zow" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="Pzh-Fy-Ow9"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="E7q-aG-o1T" secondAttribute="trailing" id="YqT-Hq-NWS"/>
+                            <constraint firstAttribute="bottomMargin" secondItem="gOc-co-3qx" secondAttribute="bottom" id="eMK-Bk-w3D"/>
+                            <constraint firstItem="E7q-aG-o1T" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="i7v-rh-asB"/>
+                            <constraint firstItem="gOc-co-3qx" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="v2u-2W-jLo"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="currencyLabel" destination="s2j-AH-Tf1" id="EE3-jD-JqQ"/>
+                        <outlet property="currencyPicker" destination="gOc-co-3qx" id="tVk-iV-CeL"/>
+                        <outlet property="rateLabel" destination="Dox-Fd-huG" id="tNU-2o-5MC"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="139" y="131"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="Background" width="810" height="1440"/>
+        <image name="bitcoinsign.arrow.trianglehead.counterclockwise.rotate.90" catalog="system" width="128" height="119"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
